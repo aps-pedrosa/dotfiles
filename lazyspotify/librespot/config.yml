@@ -1,0 +1,18 @@
+log_level: error
+zeroconf_enabled: false
+mpris_enabled: true
+audio_backend: alsa
+device_name: lazyspotify
+credentials:
+    type: spotify_token
+    spotify_token:
+        username: 31afil44ffotx4xxfqhobp53dixe
+        access_token: BQBNTwWKSX4adNnMG0mZ6HZrzq1fAL0UHyd8VdlxEsujYV93J8S0j896pGEv8q-ztHt1tnDR8bmmFyiT-HH7PgKy3y96qI0sDJD2N8CgEUqlWv7GLVhfliNkTjSatTArKb61UEcwDAD_ul-tJLckt-BQ2pKff83rl8Sia7DSV6UtgxeTZDV_fOnKTxJpveVWlBRbnqd55MsNHHTar0Lej7buT9Geiaow7Z3s-7mqt7c_8DA6l-c6d9HyN9MeBx3rti3sOlldH_PuFujrluXeLwjKRTZlsa9PWC_f3MN_qNhGFA
+server:
+    enabled: true
+    address: 127.0.0.1
+    port: 4040
+    allow_origin: '*'
+    cert_file: ""
+    key_file: ""
+    image_size: small

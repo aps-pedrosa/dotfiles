@@ -1,0 +1,6 @@
+2026/04/19-17:49:16.942 577 Reusing MANIFEST /home/aps/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/19-17:49:16.943 577 Recovering log #3
+2026/04/19-17:49:17.034 577 Reusing old log /home/aps/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/000003.log 
+2026/04/19-17:49:20.125 577 Level-0 table #5: started
+2026/04/19-17:49:20.173 577 Level-0 table #5: 1307936 bytes OK
+2026/04/19-17:49:20.178 577 Delete type=0 #3

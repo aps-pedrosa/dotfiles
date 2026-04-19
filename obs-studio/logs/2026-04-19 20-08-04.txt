@@ -1,0 +1,193 @@
+20:08:04.528: Platform: Wayland
+20:08:04.529: CPU Name: AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx
+20:08:04.529: CPU Speed: 1767.832MHz
+20:08:04.529: Physical Cores: 4, Logical Cores: 8
+20:08:04.529: Physical Memory: 17853MB Total, 4837MB Free
+20:08:04.529: Kernel Version: Linux 6.19.10-arch1-1
+20:08:04.529: Distribution: "Arch Linux" Unknown
+20:08:04.529: Desktop Environment: KDE (KDE)
+20:08:04.529: Session Type: wayland
+20:08:04.531: Current Date/Time: 2026-04-19, 08:08:04 PM
+20:08:04.531: Browser Hardware Acceleration: true
+20:08:04.531: Qt Version: 6.11.0 (runtime), 6.11.0 (compiled)
+20:08:04.531: Portable mode: false
+20:08:04.579: OBS 32.1.0 (linux)
+20:08:04.579: ---------------------------------
+20:08:04.580: ---------------------------------
+20:08:04.580: audio settings reset:
+20:08:04.580: 	samples per sec: 48000
+20:08:04.580: 	speakers:        2
+20:08:04.580: 	max buffering:   960 milliseconds
+20:08:04.580: 	buffering type:  dynamically increasing
+20:08:04.582: ---------------------------------
+20:08:04.582: Initializing OpenGL...
+20:08:04.582: Using EGL/Wayland
+20:08:04.594: Initialized EGL 1.5
+20:08:04.615: Loading up OpenGL on adapter AMD AMD Radeon Vega 10 Graphics (radeonsi, raven, ACO, DRM 3.64, 6.19.10-arch1-1)
+20:08:04.615: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 26.0.3-arch1.1, shading language 4.60
+20:08:04.657: ---------------------------------
+20:08:04.657: video settings reset:
+20:08:04.657: 	base resolution:   1920x1080
+20:08:04.657: 	output resolution: 1280x720
+20:08:04.657: 	downscale filter:  Bicubic
+20:08:04.657: 	fps:               30/1
+20:08:04.657: 	format:            NV12
+20:08:04.657: 	YUV mode:          Rec. 709/Partial
+20:08:04.657: NV12 texture support enabled
+20:08:04.657: P010 texture support not available
+20:08:04.663: Audio monitoring device:
+20:08:04.663: 	name: Default
+20:08:04.663: 	id: default
+20:08:04.665: ---------------------------------
+20:08:04.667: Failed to load 'en-US' text for module: 'decklink-captions.so'
+20:08:04.668: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+20:08:04.669: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+20:08:04.669: Failed to initialize module 'decklink.so'
+20:08:04.852: [pipewire] Available capture sources:
+20:08:04.852: [pipewire]     - Monitor source
+20:08:04.852: [pipewire]     - Window source
+20:08:04.866: v4l2loopback not installed, virtual camera not registered
+20:08:04.894: VAAPI: API version 1.23
+20:08:04.895: FFmpeg VAAPI H264 encoding supported
+20:08:04.902: FFmpeg VAAPI AV1 encoding not supported
+20:08:04.909: FFmpeg VAAPI HEVC encoding supported
+20:08:04.914: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+20:08:04.914: 
+20:08:04.914: NVENC not supported
+20:08:04.914: Failed to initialize module 'obs-nvenc.so'
+20:08:04.954: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.2 | RPC Version: 1)
+20:08:04.954: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.11.0 | Qt version (run-time): 6.11.0
+20:08:04.954: [obs-websocket] [obs_module_load] Linked ASIO Version: 103600
+20:08:04.959: [obs-websocket] [obs_module_load] Module loaded.
+20:08:04.964: ---------------------------------
+20:08:04.964:   Loaded Modules:
+20:08:04.964:     text-freetype2.so
+20:08:04.964:     rtmp-services.so
+20:08:04.964:     obs-x264.so
+20:08:04.964:     obs-websocket.so
+20:08:04.964:     obs-webrtc.so
+20:08:04.964:     obs-vst.so
+20:08:04.964:     obs-transitions.so
+20:08:04.964:     obs-qsv11.so
+20:08:04.964:     obs-outputs.so
+20:08:04.964:     obs-libfdk.so
+20:08:04.964:     obs-filters.so
+20:08:04.964:     obs-ffmpeg.so
+20:08:04.964:     linux-v4l2.so
+20:08:04.964:     linux-pulseaudio.so
+20:08:04.964:     linux-pipewire.so
+20:08:04.964:     linux-jack.so
+20:08:04.964:     linux-capture.so
+20:08:04.964:     linux-alsa.so
+20:08:04.964:     image-source.so
+20:08:04.964:     frontend-tools.so
+20:08:04.964:     decklink-output-ui.so
+20:08:04.964:     decklink-captions.so
+20:08:04.964: ---------------------------------
+20:08:04.964: ---------------------------------
+20:08:04.964: Available Encoders:
+20:08:04.964:   Video Encoders:
+20:08:04.964: 	- ffmpeg_svt_av1 (SVT-AV1)
+20:08:04.964: 	- ffmpeg_aom_av1 (AOM AV1)
+20:08:04.964: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+20:08:04.964: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+20:08:04.964: 	- obs_x264 (x264)
+20:08:04.964:   Audio Encoders:
+20:08:04.964: 	- ffmpeg_aac (FFmpeg AAC)
+20:08:04.964: 	- ffmpeg_opus (FFmpeg Opus)
+20:08:04.964: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+20:08:04.964: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+20:08:04.964: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+20:08:04.964: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+20:08:04.964: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+20:08:04.964: 	- libfdk_aac (libfdk AAC)
+20:08:04.964: ==== Startup complete ===============================================
+20:08:05.009: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+20:08:05.009: All scene data cleared
+20:08:05.009: ------------------------------------------------
+20:08:05.020: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+20:08:05.020: Deduplication logic is being applied to all monitored sources.
+20:08:05.020: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.2) 15.0.0'
+20:08:05.020: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+20:08:05.020: pulse-input: Started recording from 'alsa_output.pci-0000_03_00.6.analog-stereo.monitor' (default)
+20:08:05.020: [Loaded global audio device]: 'Desktop Audio'
+20:08:05.021: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.2) 15.0.0'
+20:08:05.021: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+20:08:05.021: pulse-input: Started recording from 'alsa_input.pci-0000_03_00.6.analog-stereo' (default)
+20:08:05.021: [Loaded global audio device]: 'Mic/Aux'
+20:08:05.024: Switched to scene 'Scene'
+20:08:05.024: ------------------------------------------------
+20:08:05.024: Loaded scenes:
+20:08:05.024: - scene 'Scene':
+20:08:05.024: ------------------------------------------------
+20:08:05.041: VolumeMeter(0x556937b36290)  does not have a property named  "peakDecayRate"
+20:08:05.047: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+20:08:05.047: Deduplication logic is being applied to all monitored sources.
+20:08:05.050: VolumeMeter(0x556937b36290)  does not have a property named  "peakDecayRate"
+20:08:05.053: VolumeMeter(0x556937b73ce0)  does not have a property named  "peakDecayRate"
+20:08:05.055: VolumeMeter(0x556937b73ce0)  does not have a property named  "peakDecayRate"
+20:08:05.060: VolumeMeter(0x556937b36290)  does not have a property named  "peakDecayRate"
+20:08:05.062: VolumeMeter(0x556937b73ce0)  does not have a property named  "peakDecayRate"
+20:08:05.132: VolumeMeter(0x556937b36290)  does not have a property named  "peakDecayRate"
+20:08:05.135: VolumeMeter(0x556937b36290)  does not have a property named  "peakDecayRate"
+20:08:05.138: VolumeMeter(0x556937b73ce0)  does not have a property named  "peakDecayRate"
+20:08:05.141: VolumeMeter(0x556937b73ce0)  does not have a property named  "peakDecayRate"
+20:08:05.159: VolumeMeter(0x556937b36290)  does not have a property named  "peakDecayRate"
+20:08:05.165: VolumeMeter(0x556937b73ce0)  does not have a property named  "peakDecayRate"
+20:08:05.604: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+20:08:05.604: 
+20:08:35.031: PipeWire initialized
+20:08:35.039: User added source 'Screen Capture (PipeWire)' (pipewire-screen-capture-source) to scene 'Scene'
+20:08:35.078: [pipewire] Screencast session created
+20:08:35.101: [pipewire] Asking for monitor and window
+20:08:41.924: [pipewire] source selected, setting up screencast
+20:08:41.949: [pipewire] Server version: 1.6.2
+20:08:41.949: [pipewire] Library version: 1.6.2
+20:08:41.949: [pipewire] Header version: 1.6.2
+20:08:41.950: [pipewire] Created stream 0x556938ae5be0
+20:08:41.950: [pipewire] Stream 0x556938ae5be0 state: "connecting" (error: none)
+20:08:41.952: [pipewire] Playing stream 0x556938ae5be0
+20:08:41.953: [pipewire] Stream 0x556938ae5be0 state: "paused" (error: none)
+20:08:42.059: [pipewire] Negotiated format:
+20:08:42.059: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+20:08:42.059: [pipewire]     Modifier: 0x0
+20:08:42.059: [pipewire]     Size: 1920x1080
+20:08:42.059: [pipewire]     Framerate: 0/1
+20:08:42.060: [pipewire] Negotiated format:
+20:08:42.060: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+20:08:42.060: [pipewire]     Modifier: 0x20000044041ba01
+20:08:42.060: [pipewire]     Size: 1920x1080
+20:08:42.060: [pipewire]     Framerate: 0/1
+20:08:42.065: [pipewire] Stream 0x556938ae5be0 state: "streaming" (error: none)
+20:08:49.643: ---------------------------------
+20:08:49.643: [x264 encoder: 'simple_video_recording'] preset: veryfast
+20:08:49.643: [x264 encoder: 'simple_video_recording'] profile: high
+20:08:49.643: [x264 encoder: 'simple_video_recording'] settings:
+20:08:49.643: 	rate_control: CRF
+20:08:49.643: 	bitrate:      0
+20:08:49.643: 	buffer size:  0
+20:08:49.643: 	crf:          21
+20:08:49.643: 	fps_num:      30
+20:08:49.643: 	fps_den:      1
+20:08:49.643: 	width:        1280
+20:08:49.643: 	height:       720
+20:08:49.643: 	keyint:       250
+20:08:49.643: 
+20:08:49.651: libfdk_aac encoder created
+20:08:49.651: libfdk_aac bitrate: 192, channels: 2
+20:08:49.685: ==== Recording Start ===============================================
+20:08:49.685: [mp4 output: 'simple_file_output'] Writing Hybrid MP4/MOV file '/home/aps/2026-04-19 20-08-49.mp4'...
+20:10:42.566: [mp4 muxer: 'simple_file_output'] Flushing final fragment...
+20:10:42.567: [mp4 muxer: 'simple_file_output'] Number of fragments: 17
+20:10:42.568: [mp4 muxer: 'simple_file_output'] Full moov size: 60 KiB
+20:10:42.568: [mp4 muxer: 'simple_file_output'] Final mdat size: 6750 KiB
+20:10:42.568: Output 'simple_file_output': stopping
+20:10:42.568: Output 'simple_file_output': Total frames output: 3360
+20:10:42.568: Output 'simple_file_output': Total drawn frames: 3384 (3387 attempted)
+20:10:42.568: Output 'simple_file_output': Number of lagged frames due to rendering lag/stalls: 3 (0.1%)
+20:10:42.568: [mp4 output: 'simple_file_output'] Waiting for file writer to finish...
+20:10:42.568: [mp4 output: 'simple_file_output'] File output complete. Finalization took 1 ms.
+20:10:42.570: ==== Recording Stop ================================================
+20:10:42.579: libfdk_aac encoder destroyed
+20:11:47.220: Settings changed (outputs)
+20:11:47.220: ------------------------------------------------

@@ -1,0 +1,6 @@
+2026/04/18-06:06:50.097 598 Reusing MANIFEST /home/aps/.config/obsidian/Local Storage/leveldb/MANIFEST-000001
+2026/04/18-06:06:50.137 598 Recovering log #3
+2026/04/18-06:06:50.140 598 Reusing old log /home/aps/.config/obsidian/Local Storage/leveldb/000003.log 
+2026/04/19-09:03:19.941 6c6 Level-0 table #5: started
+2026/04/19-09:03:19.948 6c6 Level-0 table #5: 8575 bytes OK
+2026/04/19-09:03:19.951 6c6 Delete type=0 #3
